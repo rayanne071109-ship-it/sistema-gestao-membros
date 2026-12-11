@@ -1,0 +1,9 @@
+nome,email,cidade,endereco,perfil,data_cadastro
+Ana Souza,ana.souza@exemplo.com,Lagoa Formosa,Rua das Flores 123,administrador,2026-01-10
+Bruno Lima,bruno.lima@exemplo.com,Patos de Minas,Av. Brasil 456,diretor,2026-01-12
+Carla Mendes,carla.mendes@exemplo.com,Lagoa Formosa,Rua Central 78,administrador,2026-02-05
+Diego Rocha,diego.rocha@exemplo.com,Carmo do Paranaíba,Rua do Comércio 90,diretor,2026-02-20
+Elisa Ferreira,elisa.ferreira@exemplo.com,Lagoa Formosa,Praça da Matriz 10,administrador,2026-03-02
+Felipe Costa,felipe.costa@exemplo.com,Patos de Minas,Rua São José 234,diretor,2026-03-15
+Gabriela Alves,gabriela.alves@exemplo.com,Lagoa Formosa,Av. Getúlio Vargas 567,administrador,2026-04-01
+Henrique Dias,henrique.dias@exemplo.com,Carmo do Paranaíba,Rua Minas Gerais 321,diretor,2026-04-10
